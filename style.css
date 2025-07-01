@@ -1,5 +1,38 @@
 body {
-  font-family: sans-serif;
-  background-color: #f7f7f7;
-  padding: 20px;
+  font-family: Arial, sans-serif;
+  background-color: #f0f4f8;
+  text-align: center;
+  margin-top: 100px;
+}
+
+h1 {
+  font-size: 40px;
+  color: #333;
+}
+
+.buttons {
+  margin-top: 40px;
+}
+
+.button {
+  text-decoration: none;
+  padding: 15px 30px;
+  margin: 10px;
+  font-size: 18px;
+  border-radius: 10px;
+  display: inline-block;
+}
+
+.start {
+  background-color: #4CAF50;
+  color: white;
+}
+
+.translator {
+  background-color: #2196F3;
+  color: white;
+}
+
+.button:hover {
+  opacity: 0.85;
 }
