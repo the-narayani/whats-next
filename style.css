@@ -1,3 +1,48 @@
+/* 🔧 Responsive Navigation Bar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #20232a;
+  color: white;
+  padding: 15px 5%;
+  position: fixed;
+  width: 100%;
+  top: 0;
+  left: 0;
+  box-sizing: border-box;
+}
+
+.navbar h2 {
+  margin: 0;
+  font-size: 24px;
+  white-space: nowrap;
+}
+
+.account-btn {
+  text-decoration: none;
+  color: white;
+  background-color: #61dafb;
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-weight: bold;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 150px;
+}
+
+.account-btn:hover {
+  background-color: #4ec2e7;
+}
+
+/* Push page content below the fixed navbar */
+.container {
+  margin-top: 100px;
+  padding: 0 5%;
+}
+
+
 body {
   font-family: Arial, sans-serif;
   background-color: #f0f4f8;
