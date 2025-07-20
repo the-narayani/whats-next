@@ -80,3 +80,9 @@ h1 {
 .button:hover {
   opacity: 0.85;
 }
+
+nav a {
+  text-decoration: none;
+  color: #ffffff;
+  font-weight: bold;
+}
